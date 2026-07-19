@@ -1,0 +1,53 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Local environments and editor settings
+.env
+.env.*
+.venv/
+env/
+venv/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Data, trained models, checkpoints, and generated results are not released
+/data/
+/models/
+/results/
+/outputs/
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.parquet
+*.feather
+*.h5
+*.keras
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.onnx
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.svg
+prediction_results*
+prediction_TP*
+
+# Machine-specific full environment export and incomplete local script
+/environment.yml
+/bin/run_comparison.py
+
+# Logs and local secrets
+*.log
+*.pem
+*.key
